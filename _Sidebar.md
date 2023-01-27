@@ -8,7 +8,7 @@
 * [페이지 디자인]
 
 ### Daily Log
-* [DAY 1]
+* [DAY 1](https://github.com/100space/project2/wiki/Day-1)
 * [DAY 2]
 * [DAY 3]
 * [DAY 4]
