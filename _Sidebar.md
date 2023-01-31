@@ -3,7 +3,7 @@
 
 ### Project
 * [DB설계](https://github.com/100space/project2/wiki/%5BDB%EC%84%A4%EA%B3%84%5D)
-* [기본사항]
+* [기본사항](https://github.com/100space/project2/wiki/%5B%EA%B8%B0%EB%B3%B8%EC%82%AC%ED%95%AD%5D)
 * [이슈&해결]
 * [페이지 디자인]
 
