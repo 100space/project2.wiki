@@ -4,7 +4,7 @@
 ### Project
 * [DB설계](https://github.com/100space/project2/wiki/%5BDB%EC%84%A4%EA%B3%84%5D)
 * [기본사항](https://github.com/100space/project2/wiki/%5B%EA%B8%B0%EB%B3%B8%EC%82%AC%ED%95%AD%5D)
-* [이슈&해결]
+* [이슈&해결](https://github.com/100space/project2/wiki/%5B%EC%9D%B4%EC%8A%88&%ED%95%B4%EA%B2%B0%5D)
 * [페이지 디자인]
 
 ### Daily Log
