@@ -5,7 +5,7 @@
 3) 최초 작성시 중복되는 Field 모두 작성 후 중복 Field 는 ForeignKey setting 진행
 4) 구현하고자 하는 기능에 부합하는 Table 설계 구성
 
-Table Version : 2023.01.30 Version 1
+### Table Version : 2023.01.30 Version 1
 
 ```sql
 CREATE TABLE `User` (
