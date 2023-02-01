@@ -22,3 +22,18 @@ Day 2 Will be update
 1) HTML Page 1차 작성 완료
 2) Backend Defaults Setting / FrontEnd 영역 분배
 3) Backend & Frontend Initial 예정
+
+## Day2 Completed
+
+1) HTML Page 1차 작성완료
+2) Backend Default Setting ( User Area) 
+3) FrontEnd user Basic Feature (Join, Login) 구현
+4) Front/Backend 연결 완료
+
+Day 3 Will be update
+1) Front-end Area
+- Axios Feature 기능 구현
+- HTML Render 구현
+2) Backend Area
+- DB Table Model 수정 및 구현
+- Backend board area 기초기능 구현 
