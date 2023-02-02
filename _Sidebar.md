@@ -10,6 +10,6 @@
 ### Daily Log
 * [DAY 1](https://github.com/100space/project2/wiki/Day-1#daily-log---project-1%EC%9D%BC%EC%B0%A8)
 * [DAY 2](https://github.com/100space/project2/wiki/Daily-Log---Project-2%EC%9D%BC%EC%B0%A8#daily-log---project-2%EC%9D%BC%EC%B0%A8)
-* [DAY 3]
+* [DAY 3](https://github.com/100space/project2/wiki/Daily-Log---Project-3%EC%9D%BC%EC%B0%A8)
 * [DAY 4]
 * [DAY 5]
