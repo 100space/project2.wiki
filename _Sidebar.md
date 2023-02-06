@@ -12,7 +12,7 @@
 * [DAY 2](https://github.com/100space/project2/wiki/Daily-Log---Project-2%EC%9D%BC%EC%B0%A8#daily-log---project-2%EC%9D%BC%EC%B0%A8)
 * [DAY 3](https://github.com/100space/project2/wiki/Daily-Log---Project-3%EC%9D%BC%EC%B0%A8)
 * [DAY 4](https://github.com/100space/project2/wiki/Daily-Log---Project-4%EC%9D%BC%EC%B0%A8)
-* [DAY 5]
+* [DAY 5](https://github.com/100space/project2/wiki/Daily-Log---Project-5%EC%9D%BC%EC%B0%A8)
 * [Day 6] 
 * [Day 7] 
 * [Day 8]
