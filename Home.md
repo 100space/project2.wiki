@@ -55,3 +55,29 @@ Day 4 Will be update
 
 2) Backend Area
 - Will be update
+
+## Day4 Completed
+1) Front 
+- 회원가입시 KAKAO지도 API 사용 연동
+- DB 회원가입 검증
+- Main / User Interface & UI 작업완료
+- User Axios / Backend 연결 작업완료
+
+2)BackEnd
+- DB 더미데이터 생성
+- 통신 작업완료
+
+Day 5 Will be update
+Board 기초작업
+
+## Day5 Completed
+1)Front
+- Board list/View/Write 작업완료
+- Board 기본 기능 작업
+
+2) Backend
+- Will be update
+
+
+Day 6 Will be update
+Board 작업예정 
