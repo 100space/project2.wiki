@@ -81,3 +81,8 @@ Board 기초작업
 
 Day 6 Will be update
 Board 작업예정 
+
+##Day 6 Completed
+1) MyPage 작업완료
+2) 회원가입 이용약관 iFrame 적용완료
+3) Board CRUD 기초 설계 진행
