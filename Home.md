@@ -98,3 +98,11 @@ User 기능 마무리 및 Board 작업
 Day 8 Will be update
 Board 기능 구현
 
+##Day 7 Completed
+1)Front Router작업
+2)Notification 기능 구현
+3)Board CRUD 작업 진행
+
+Day 8 Will be update
+Board 기능 구현
+
