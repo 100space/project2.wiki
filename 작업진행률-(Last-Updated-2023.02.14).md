@@ -44,3 +44,20 @@ Progress : 18.2%
 5) Comment Modify
 6) Comment Delete
 7) HashTag
+
+## Admin Area
+
+0 Completed of total 6 Item
+
+### In Progress
+
+None
+
+### Will
+
+1) HTML
+2) CSS
+3) Category 관리
+4) 회원정보 관리
+5) 게시물 관리
+6) 통계
