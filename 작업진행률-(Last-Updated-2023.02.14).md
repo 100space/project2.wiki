@@ -22,3 +22,25 @@ Progress : 60%
 
 ### Will 
 1) 나의 반응 - 작업예정
+
+## Board Area
+Progress : 18.2% 
+2 Completed of total 11 item
+
+### resolved
+1) MainCd 게시판 list
+2) View Page
+
+### In progress
+1) Write - Backend JSON Parse 
+2) Modify - Backend JSON Parse
+
+
+### Will
+1) Delete 
+2) SubCd 게시판 List
+3) Comment create
+4) Comment to Comment
+5) Comment Modify
+6) Comment Delete
+7) HashTag
