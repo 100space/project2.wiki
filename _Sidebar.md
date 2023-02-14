@@ -6,6 +6,7 @@
 * [기본사항](https://github.com/100space/project2/wiki/%5B%EA%B8%B0%EB%B3%B8%EC%82%AC%ED%95%AD%5D)
 * [이슈&해결](https://github.com/100space/project2/wiki/%5B%EC%9D%B4%EC%8A%88&%ED%95%B4%EA%B2%B0%5D)
 * [페이지 디자인](https://github.com/100space/project2/wiki/%5B%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%94%94%EC%9E%90%EC%9D%B8%5D)
+* [작업 진행률]
 
 ### Daily Log
 * [DAY 1](https://github.com/100space/project2/wiki/Day-1#daily-log---project-1%EC%9D%BC%EC%B0%A8)
