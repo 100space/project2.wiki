@@ -129,3 +129,11 @@ Board 기능 구현
 6) Backend Model 수정
 7) Backend CRUD 재작업
 
+## Day 12 Completed
+1) 회원정보 수정 프로필 사진 업로드 처리
+2) 회원가입 약관 동의 처리
+3) Admin HTML/CSS 기본 구성
+4) Paging/Index 화면 재구성
+5) Comment 기능 재추가
+6) 나의 글 기능 추가
+7) Board Router/Backend 처리
