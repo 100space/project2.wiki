@@ -22,5 +22,5 @@
 * [Day 11](https://github.com/100space/project2/wiki/Daily-Log---Project-11%EC%9D%BC%EC%B0%A8)
 * [Day 12](https://github.com/100space/project2/wiki/Daily-Log---Project-12%EC%9D%BC%EC%B0%A8)
 * [Day 13](https://github.com/100space/project2/wiki/Daily-Log---Project-13%EC%9D%BC%EC%B0%A8)
-* [Day 14]
-* [Day 15](https://github.com/100space/project2/wiki/Daily-Log---Project-15%EC%9D%BC%EC%B0%A8
+* [Day 14](https://github.com/100space/project2/wiki/Daily-Log---Project-14%EC%9D%BC%EC%B0%A8)
+* [Day 15](https://github.com/100space/project2/wiki/Daily-Log---Project-15%EC%9D%BC%EC%B0%A8)
